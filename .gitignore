@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build directories
+bin/
+
+# Go workspace
+vendor/
+
+# Editor files
+.vscode/
+.DS_Store
+.db*
